@@ -1,0 +1,23 @@
+h1{
+   color: crimson;
+    font-size: 50px;
+    text-shadow: 4px 4px 8px grey;
+}
+button{
+    background-color: coral;
+    color: white;
+    width: 80px;
+    padding: 10px;
+    margin-left: 30px;
+    border-radius: 10px;
+
+
+}
+img{
+    width: 350px;
+    height: 300px;
+
+}
+button:hover{
+    background-color: gray;
+}

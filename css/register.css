@@ -1,0 +1,39 @@
+form{
+    background-color: lavenderblush;
+    width: 50%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 12px gray;
+    color: black;
+    
+}
+legend{
+  font-size: 30px;  
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 0 0 12px gray;
+}
+input[type=text], input[type=email], input[type=password], input[type=date], input[type=datetime-local], input[type=tel], select{
+    width: 100%;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    padding-left: 10px;
+    margin-top: 10px;
+}
+button{
+    margin: 0 auto;
+    font-weight:bold ;
+    border-radius: 20px;
+    background-color: lightpink;
+    display: block;
+    width: 50%;
+    height: 50px;
+    border: none;
+}
+body{
+    background-image:url(../assets/im.jpeg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}

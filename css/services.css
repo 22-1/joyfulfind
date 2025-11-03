@@ -1,0 +1,75 @@
+h1{
+    text-align: center;
+    color: rgb(22, 209, 175);
+}
+.jan{
+    font-size: 40px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    
+}
+.gra{
+    font-weight: bold;
+    font-style: italic;
+}
+#ge{
+   background-color:lavenderblush; 
+   display: flex;
+   padding: 40px;
+   margin: 30px;
+   border-radius: 20px;
+   transition: 1s;
+
+}
+#ge:hover{
+    background-color: gray;
+    
+}
+#ge img{
+    margin-right: 30px;
+}
+#sup{
+    display: flex;
+   margin: 30px;
+    border-radius: 20px;
+    
+}
+#sup img{
+    margin-right:30px ;
+}
+
+#wee img {
+    width: 300px;
+    height:200px ;
+   
+
+
+}
+#wee{
+    margin-right: 100px;
+    margin-left: 20px;
+    
+}
+#cr{
+    display: flex;
+   
+}
+#em img{
+    width:300px;
+    height: 200px;
+    border-radius:20px ;
+
+}
+#eme {
+    margin-right: 100px;
+
+}
+#saw img{
+    width: 300px;
+    height: 200px;
+}
+#saw {
+   margin-left: 100px;
+   
+}
